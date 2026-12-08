@@ -2,11 +2,82 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.hlcyn.org/</id>
     <title>Halcyon Blog Blog</title>
-    <updated>2026-11-06T00:00:00.000Z</updated>
+    <updated>2026-12-09T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://blog.hlcyn.org/"/>
     <subtitle>Halcyon Blog Blog</subtitle>
     <icon>https://blog.hlcyn.org/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Shh, Quiet Down That App – December 2026 Update]]></title>
+        <id>https://blog.hlcyn.org/december-2026-update</id>
+        <link href="https://blog.hlcyn.org/december-2026-update"/>
+        <updated>2026-12-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Shh, Quiet Down That App – December 2026 Update]]></summary>
+        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="Shh, Quiet Down That App – December 2026 Update" src="https://blog.hlcyn.org/assets/images/banner-69bdeb5e87d05fdb25720ac17aa851fd.jpg" width="1920" height="1080" class="img_ev3q"></p>
+<p>As we wrap up the year with <strong>Halcyon 17 Calla Lily</strong>, we've been focusing on the details that make daily use feel smoother, quieter, and safer.</p>
+<p>Today, we're rolling out the <strong>December 2026 Update</strong> for <strong>Halcyon 17.0</strong> (Android 17 QPR0), bringing stronger lock-screen privacy, granular audio and power controls, refined launcher animations, and important stability fixes.</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-new-in-halcyon-170-android-17-qpr0">What's New in Halcyon 17.0 (Android 17 QPR0)<a href="https://blog.hlcyn.org/december-2026-update#whats-new-in-halcyon-170-android-17-qpr0" class="hash-link" aria-label="Direct link to What's New in Halcyon 17.0 (Android 17 QPR0)" title="Direct link to What's New in Halcyon 17.0 (Android 17 QPR0)" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="privacy--security">Privacy &amp; Security<a href="https://blog.hlcyn.org/december-2026-update#privacy--security" class="hash-link" aria-label="Direct link to Privacy &amp; Security" title="Direct link to Privacy &amp; Security" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>Duress PIN:</strong> Added a duress password/PIN that instantly wipes the device when entered at the lock screen, so your data stays protected if you're ever forced to unlock your phone.</li>
+<li class=""><strong>Mock Location Override:</strong> Added an option to hide mock location usage from apps.</li>
+<li class=""><strong>December 2026 Security Patch:</strong> Merged the latest AOSP security update (<code>android-security-17.0.0_r4</code>) to keep your device safe and secure.</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="launcher--visual-polish">Launcher &amp; Visual Polish<a href="https://blog.hlcyn.org/december-2026-update#launcher--visual-polish" class="hash-link" aria-label="Direct link to Launcher &amp; Visual Polish" title="Direct link to Launcher &amp; Visual Polish" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>Dock Search Transition:</strong> The Hotseat/Dock search bar now fades into the page indicator as you swipe between home screen pages, then fades back into the search bar when you stop.</li>
+<li class=""><strong>App Drawer Search Experience:</strong> The app drawer search bar now slides up from the bottom with a smooth spring animation, and displays <strong>Suggested Apps</strong> and <strong>Search History</strong> instead of an empty screen.</li>
+<li class=""><strong>Better Large Display Layout:</strong> App options on large displays now appear as compact cards instead of a full-width bottom sheet, for a cleaner look on tablets and foldables.</li>
+<li class=""><strong>Proper Background Blur:</strong> The app options bottom sheet and bubble menu now blur the content behind them rather than just the wallpaper.</li>
+<li class=""><strong>Smoother Blur Effects:</strong> Updated to BlurView 4.0 and fixed overscroll animations and ripple effects on gestures that use blur.</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="system-audio--power">System, Audio &amp; Power<a href="https://blog.hlcyn.org/december-2026-update#system-audio--power" class="hash-link" aria-label="Direct link to System, Audio &amp; Power" title="Direct link to System, Audio &amp; Power" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>Per-App Volume:</strong> Added per-app volume controls so you can set the loudness of each app independently.</li>
+<li class=""><strong>Flipendo / Extreme Battery Saver:</strong> Brought back Flipendo/Extreme Battery Saver to stretch your battery further when you need it most.</li>
+<li class=""><strong>NestUI Pocket Mode:</strong> Brought back the NestUI Pocket Mode design, and fixed an issue where touches were still registered while the phone was in your pocket.</li>
+<li class=""><strong>More Languages:</strong> Translated Settings into several more languages.</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="bug-fixes--stability">Bug Fixes &amp; Stability<a href="https://blog.hlcyn.org/december-2026-update#bug-fixes--stability" class="hash-link" aria-label="Direct link to Bug Fixes &amp; Stability" title="Direct link to Bug Fixes &amp; Stability" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>Crash Fixes:</strong> Fixed a crash when tapping Memory info in Recents/Overview, and resolved a Settings crash when toggling Live Caption.</li>
+<li class=""><strong>In-Call Vibration Fix:</strong> Fixed the in-call vibration feature so it works reliably again.</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="changelog-summary">Changelog Summary<a href="https://blog.hlcyn.org/december-2026-update#changelog-summary" class="hash-link" aria-label="Direct link to Changelog Summary" title="Direct link to Changelog Summary" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Privacy &amp; Security:</strong> Duress PIN/password wipe, mock location override per app, <code>android-security-17.0.0_r4</code> security patch.</li>
+<li class=""><strong>Launcher &amp; UI:</strong> Hotseat/Dock search-to-indicator transition, spring-animated app drawer search with Suggested Apps and Search History, compact app options cards on large displays, proper content-behind background blur, BlurView 4.0 with fixed overscroll and gesture ripples.</li>
+<li class=""><strong>System, Audio &amp; Power:</strong> Per-app volume controls, Flipendo/Extreme Battery Saver, NestUI Pocket Mode with touch-registration fix, expanded Settings translations.</li>
+<li class=""><strong>Fixes:</strong> Memory info crash in Recents/Overview, Live Caption toggle crash in Settings, in-call vibration reliability fix.</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-note-on-android-17-qpr2">A Note on Android 17 QPR2<a href="https://blog.hlcyn.org/december-2026-update#a-note-on-android-17-qpr2" class="hash-link" aria-label="Direct link to A Note on Android 17 QPR2" title="Direct link to A Note on Android 17 QPR2" translate="no">​</a></h2>
+<p>Google recently released <strong>Android 17 QPR2</strong>, and we know some of you are already wondering when <strong>Halcyon 17.2</strong> will follow.</p>
+<p>To set expectations early: <strong>we won't be shipping a 17.2 release in the near future.</strong> We want to take our time working through the new upstream changes and won't rush development just to chase a quick release. In the meantime, we'll continue keeping <strong>Halcyon 17.0</strong> polished and up to date.</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="halcyon-162-android-16-qpr2">Halcyon 16.2 (Android 16 QPR2)<a href="https://blog.hlcyn.org/december-2026-update#halcyon-162-android-16-qpr2" class="hash-link" aria-label="Direct link to Halcyon 16.2 (Android 16 QPR2)" title="Direct link to Halcyon 16.2 (Android 16 QPR2)" translate="no">​</a></h2>
+<p>For devices on our <strong>Halcyon 16.2</strong> branch (codenamed <strong>Bloom</strong>, based on Android 16 QPR2):</p>
+<blockquote>
+<p><strong>Status:</strong> <em>To be updated</em></p>
+</blockquote>
+<p>Maintainers are actively finalizing test builds and upstream patches for 16.2. Detailed release notes and build availability will be updated shortly.</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="getting-the-update">Getting the Update<a href="https://blog.hlcyn.org/december-2026-update#getting-the-update" class="hash-link" aria-label="Direct link to Getting the Update" title="Direct link to Getting the Update" translate="no">​</a></h2>
+<p>Official builds are rolling out gradually across supported devices. Keep an eye on your device's built-in updater, or check your device's portal on our <a href="https://wiki.hlcyn.org/" target="_blank" rel="noopener noreferrer" class="">Wiki</a> and announcement channels.</p>
+<p>Thank you to all our testers and maintainers for your continuous feedback and support. Enjoy the update!</p>]]></content>
+        <author>
+            <name>Alif Fathur (herobuxx)</name>
+            <uri>https://github.com/herobuxx</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Calla Lily" term="Calla Lily"/>
+        <category label="Bloom" term="Bloom"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Petals, Privacy & Polish – November 2026 Update]]></title>
         <id>https://blog.hlcyn.org/november-2026-update</id>
