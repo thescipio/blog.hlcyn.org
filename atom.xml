@@ -15,7 +15,7 @@
         <summary type="html"><![CDATA[Shh, Quiet Down That App – December 2026 Update]]></summary>
         <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="Shh, Quiet Down That App – December 2026 Update" src="https://blog.hlcyn.org/assets/images/banner-1df941ae3de836a91118e15b552cbe23.jpg" width="1920" height="1080" class="img_ev3q"></p>
 <p>As we wrap up the year with <strong>Halcyon 17 Calla Lily</strong>, we've been focusing on the details that make daily use feel smoother, quieter, and safer.</p>
-<p>Today, we're rolling out the <strong>December 2026 Update</strong> for <strong>Halcyon 17.0</strong> (Android 17 QPR0), bringing stronger lock-screen privacy, granular audio and power controls, refined launcher animations, and important stability fixes.</p>
+<p>Today, we're rolling out the <strong>December 2026 Update</strong> for <strong>Halcyon 17.0</strong> (Android 17 QPR0), bringing stronger lock-screen privacy, granular audio, display, and power controls, refined launcher animations, and important stability fixes.</p>
 <hr>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-new-in-halcyon-170-android-17-qpr0">What's New in Halcyon 17.0 (Android 17 QPR0)<a href="https://blog.hlcyn.org/december-2026-update#whats-new-in-halcyon-170-android-17-qpr0" class="hash-link" aria-label="Direct link to What's New in Halcyon 17.0 (Android 17 QPR0)" title="Direct link to What's New in Halcyon 17.0 (Android 17 QPR0)" translate="no">​</a></h2>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="privacy--security">Privacy &amp; Security<a href="https://blog.hlcyn.org/december-2026-update#privacy--security" class="hash-link" aria-label="Direct link to Privacy &amp; Security" title="Direct link to Privacy &amp; Security" translate="no">​</a></h3>
@@ -37,6 +37,7 @@
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="system-audio--power">System, Audio &amp; Power<a href="https://blog.hlcyn.org/december-2026-update#system-audio--power" class="hash-link" aria-label="Direct link to System, Audio &amp; Power" title="Direct link to System, Audio &amp; Power" translate="no">​</a></h3>
 <ul>
 <li class=""><strong>Per-App Volume:</strong> Added per-app volume controls so you can set the loudness of each app independently.</li>
+<li class=""><strong>Per-App Refresh Rate:</strong> Added per-app refresh rate settings so you can pick your preferred refresh rate for each app.</li>
 <li class=""><strong>Flipendo / Extreme Battery Saver:</strong> Brought back Flipendo/Extreme Battery Saver to stretch your battery further when you need it most.</li>
 <li class=""><strong>NestUI Pocket Mode:</strong> Brought back the NestUI Pocket Mode design, and fixed an issue where touches were still registered while the phone was in your pocket.</li>
 <li class=""><strong>More Languages:</strong> Translated Settings into several more languages.</li>
@@ -52,13 +53,13 @@
 <ul>
 <li class=""><strong>Privacy &amp; Security:</strong> Duress PIN/password wipe, mock location override per app, <code>android-security-17.0.0_r4</code> security patch.</li>
 <li class=""><strong>Launcher &amp; UI:</strong> Hotseat/Dock search-to-indicator transition, spring-animated app drawer search with Suggested Apps and Search History, compact app options cards on large displays, proper content-behind background blur, BlurView 4.0 with fixed overscroll and gesture ripples.</li>
-<li class=""><strong>System, Audio &amp; Power:</strong> Per-app volume controls, Flipendo/Extreme Battery Saver, NestUI Pocket Mode with touch-registration fix, expanded Settings translations.</li>
+<li class=""><strong>System, Audio &amp; Power:</strong> Per-app volume controls, per-app refresh rate settings, Flipendo/Extreme Battery Saver, NestUI Pocket Mode with touch-registration fix, expanded Settings translations.</li>
 <li class=""><strong>Fixes:</strong> Memory info crash in Recents/Overview, Live Caption toggle crash in Settings, in-call vibration reliability fix.</li>
 </ul>
 <hr>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-note-on-android-17-qpr2">A Note on Android 17 QPR2<a href="https://blog.hlcyn.org/december-2026-update#a-note-on-android-17-qpr2" class="hash-link" aria-label="Direct link to A Note on Android 17 QPR2" title="Direct link to A Note on Android 17 QPR2" translate="no">​</a></h2>
 <p>Google recently released <strong>Android 17 QPR2</strong>, and we know some of you are already wondering when <strong>Halcyon 17.2</strong> will follow.</p>
-<p>To set expectations early: <strong>we won't be shipping a 17.2 release in the near future.</strong> We want to take our time working through the new upstream changes and won't rush development just to chase a quick release. In the meantime, we'll continue keeping <strong>Halcyon 17.0</strong> polished and up to date.</p>
+<p>To set expectations early, <strong>Halcyon 17.2 is planned, though it will not be arriving within the next 1–2 months.</strong> Rather than rushing to be among the first to ship Android 17 QPR2, we are taking the time to thoroughly integrate the new upstream changes and will release it once it meets our quality standards. In the meantime, we will continue keeping <strong>Halcyon 17.0</strong> polished and up to date.</p>
 <hr>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="halcyon-162-android-16-qpr2">Halcyon 16.2 (Android 16 QPR2)<a href="https://blog.hlcyn.org/december-2026-update#halcyon-162-android-16-qpr2" class="hash-link" aria-label="Direct link to Halcyon 16.2 (Android 16 QPR2)" title="Direct link to Halcyon 16.2 (Android 16 QPR2)" translate="no">​</a></h2>
 <p>For devices on our <strong>Halcyon 16.2</strong> branch (codenamed <strong>Bloom</strong>, based on Android 16 QPR2):</p>
@@ -66,6 +67,13 @@
 <p><strong>Status:</strong> <em>To be updated</em></p>
 </blockquote>
 <p>Maintainers are actively finalizing test builds and upstream patches for 16.2. Detailed release notes and build availability will be updated shortly.</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wiki--contributor-updates">Wiki &amp; Contributor Updates<a href="https://blog.hlcyn.org/december-2026-update#wiki--contributor-updates" class="hash-link" aria-label="Direct link to Wiki &amp; Contributor Updates" title="Direct link to Wiki &amp; Contributor Updates" translate="no">​</a></h2>
+<p>We've also published two new documentation pages on the Halcyon Wiki for contributors and device maintainers:</p>
+<ul>
+<li class=""><strong><a href="https://wiki.hlcyn.org/development/ai-guidelines" target="_blank" rel="noopener noreferrer" class="">AI-Assisted Contribution Guidelines</a>:</strong> Outlines our expectations for AI-assisted code, scripts, resources, translations, and documentation—emphasizing human accountability, real-device testing, license and origin compliance, clean commits, and disclosing substantial AI help with an <code>Assisted-by</code> trailer.</li>
+<li class=""><strong><a href="https://wiki.hlcyn.org/development/building/adapting_device_tree" target="_blank" rel="noopener noreferrer" class="">Adapting Your Device Tree</a>:</strong> A step-by-step guide for bringing up Halcyon from an existing LineageOS or AOSP-based device tree, covering product makefiles, common configuration inheritance, Halcyon-specific device properties (<code>ro.halcyon.device.lowend</code>, <code>ro.halcyon.device.large</code>, <code>ro.surface_flinger.blur_scale</code>), and GMS builds.</li>
+</ul>
 <hr>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="getting-the-update">Getting the Update<a href="https://blog.hlcyn.org/december-2026-update#getting-the-update" class="hash-link" aria-label="Direct link to Getting the Update" title="Direct link to Getting the Update" translate="no">​</a></h2>
 <p>Official builds are rolling out gradually across supported devices. Keep an eye on your device's built-in updater, or check your device's portal on our <a href="https://wiki.hlcyn.org/" target="_blank" rel="noopener noreferrer" class="">Wiki</a> and announcement channels.</p>
